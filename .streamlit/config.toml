@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#f0883e"
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#161b22"
+textColor = "#c9d1d9"
+[server]
+headless = true
+
+[runner]
+magicEnabled = false
